@@ -1,0 +1,4672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kayal Cruise | Houseboat Cruises in Alleppey & Kumarakom</title>
+
+    <meta name="description"
+        content="Experience Kerala on the water with Kayal Cruise. Houseboat cruises in Alleppey and Kumarakom with traditional Kerala cuisine, comfortable accommodation and scenic backwater journeys.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+
+
+/* =========================================
+   HOUSEBOAT COLLECTION — INDEPENDENT DESIGN
+========================================= */
+
+.boat-collection-section {
+    width: 100%;
+    padding: 75px 0;
+    margin: 0;
+    background: #f7f8f5;
+}
+
+.boat-collection-container {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+}
+
+.boat-collection-heading {
+    margin-bottom: 30px;
+}
+
+.boat-collection-eyebrow {
+    display: inline-block;
+    color: #a48650;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.boat-collection-heading h2 {
+    font-size: clamp(27px, 4vw, 38px);
+    color: #253c32;
+    margin: 0 0 10px;
+}
+
+.boat-collection-heading p {
+    max-width: 620px;
+    color: #747c75;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.boat-collection-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.collection-boat-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e9ebe6;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.collection-boat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(28, 48, 37, .10);
+}
+
+.collection-boat-image {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+    background: #e5e9e4;
+}
+
+.collection-boat-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.collection-boat-card:hover .collection-boat-image img {
+    transform: scale(1.06);
+}
+
+.collection-boat-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #fff;
+    color: #344d3d;
+    padding: 6px 10px;
+    border-radius: 30px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.collection-boat-tag.ultra {
+    background: #c4a36a;
+    color: #fff;
+}
+
+.collection-boat-tag.premium {
+    background: #294638;
+    color: #fff;
+}
+
+.collection-boat-content {
+    padding: 15px;
+}
+
+.collection-boat-content > span {
+    color: #a48650;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.collection-boat-content h3 {
+    color: #283e33;
+    font-size: 17px;
+    margin: 6px 0 14px;
+}
+
+.collection-boat-content a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 11px;
+    border-top: 1px solid #eceeea;
+    color: #587260;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.collection-boat-content a:hover {
+    color: #b08b4d;
+}
+
+.collection-boat-content a span {
+    font-size: 17px;
+}
+
+.boat-collection-footer {
+    margin-top: 30px;
+    padding: 18px 22px;
+    background: #eaf0e9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.boat-collection-footer p {
+    margin: 0;
+    color: #344c3c;
+    font-size: 14px;
+}
+
+.boat-collection-footer a {
+    color: #957442;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+    .boat-collection-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .boat-collection-section {
+        padding: 45px 0;
+    }
+
+    .boat-collection-container {
+        width: 92%;
+    }
+
+    .boat-collection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .collection-boat-image {
+        height: 125px;
+    }
+
+    .collection-boat-content {
+        padding: 11px;
+    }
+
+    .collection-boat-content h3 {
+        font-size: 14px;
+        min-height: 36px;
+    }
+
+    .collection-boat-content a {
+        font-size: 11px;
+    }
+
+    .collection-boat-tag {
+        top: 8px;
+        left: 8px;
+        font-size: 8px;
+        padding: 5px 7px;
+    }
+
+    .boat-collection-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px;
+    }
+}
+
+
+
+
+
+
+        /* =========================================
+           RESET
+        ========================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            background: #f7f5ef;
+            color: #17201e;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+.brand img {
+    height: 65px;
+    width: auto;
+    display: block;
+}
+
+
+
+
+
+        button,
+        input,
+        select,
+        textarea {
+            font-family: inherit;
+        }
+
+        :root {
+            --dark: #17201e;
+            --dark-2: #0d1715;
+            --cream: #f7f5ef;
+            --cream-2: #ebe5d8;
+            --gold: #b89555;
+            --gold-light: #dfbd78;
+            --muted: #66716d;
+            --white: #ffffff;
+            --border: rgba(23, 32, 30, .10);
+            --max: 1240px;
+        }
+
+
+        /* =========================================
+           COMMON
+        ========================================= */
+
+        .container {
+            width: min(var(--max), calc(100% - 48px));
+            margin: auto;
+        }
+
+        .section {
+            padding: 110px 0;
+        }
+
+        .section-dark {
+            background: var(--dark);
+            color: white;
+        }
+
+        .section-heading {
+            max-width: 760px;
+            margin-bottom: 55px;
+        }
+
+        .eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            color: var(--gold);
+
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            margin-bottom: 18px;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 38px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        .section-title {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(38px, 5vw, 68px);
+            line-height: 1.05;
+            font-weight: 500;
+            letter-spacing: -1.5px;
+        }
+
+        .section-description {
+            margin-top: 20px;
+
+            color: var(--muted);
+
+            font-size: 16px;
+            line-height: 1.8;
+
+            max-width: 680px;
+        }
+
+        .section-dark .section-description {
+            color: rgba(255,255,255,.68);
+        }
+
+
+        /* =========================================
+           HEADER
+        ========================================= */
+
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 9999;
+
+            background: rgba(250,249,245,.90);
+
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+
+            border-bottom: 1px solid rgba(25,45,41,.08);
+
+            transition: .3s ease;
+        }
+
+        .site-header.scrolled {
+            background: rgba(250,249,245,.97);
+            box-shadow: 0 8px 35px rgba(20,35,31,.08);
+        }
+
+        .header-container {
+            width: min(var(--max), calc(100% - 48px));
+            height: 82px;
+            margin: auto;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .brand strong {
+            font-family: "Playfair Display", serif;
+            font-size: 24px;
+            letter-spacing: 3px;
+            color: var(--dark);
+        }
+
+        .brand span {
+            margin-top: 6px;
+
+            color: var(--gold);
+
+            font-size: 8px;
+            letter-spacing: 3px;
+            font-weight: 700;
+        }
+
+        .desktop-nav {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+        }
+
+        .nav-link {
+            position: relative;
+
+            padding: 8px 0;
+
+            color: #53605c;
+
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .nav-link::after {
+            content: "";
+
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+
+            width: 0;
+            height: 2px;
+
+            background: var(--gold);
+
+            transform: translateX(-50%);
+            transition: .3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--dark);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .header-button {
+            padding: 13px 20px;
+
+            border-radius: 30px;
+
+            background: var(--dark);
+            color: white;
+
+            font-size: 12px;
+            font-weight: 600;
+
+            transition: .3s ease;
+        }
+
+        .header-button:hover {
+            background: var(--gold);
+        }
+
+
+        /* =========================================
+           MOBILE MENU
+        ========================================= */
+
+        .menu-button {
+            display: none;
+
+            width: 44px;
+            height: 44px;
+
+            border: 0;
+            border-radius: 50%;
+
+            background: var(--dark);
+            color: white;
+
+            cursor: pointer;
+        }
+
+        .mobile-menu {
+            position: fixed;
+            top: 82px;
+            left: 0;
+
+            width: 100%;
+
+            padding: 25px;
+
+            background: #faf9f5;
+
+            border-bottom: 1px solid var(--border);
+
+            transform: translateY(-120%);
+            transition: .4s ease;
+
+            z-index: 9998;
+        }
+
+        .mobile-menu.active {
+            transform: translateY(0);
+        }
+
+        .mobile-menu a {
+            display: block;
+
+            padding: 16px 0;
+
+            border-bottom: 1px solid var(--border);
+
+            font-weight: 600;
+        }
+
+        .mobile-whatsapp {
+            margin-top: 20px;
+
+            padding: 16px;
+
+            background: #17201e;
+            color: white;
+
+            text-align: center;
+
+            border-radius: 12px;
+        }
+
+
+        /* =========================================
+           HERO
+        ========================================= */
+
+        .hero {
+            position: relative;
+
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+
+            color: white;
+
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: -3;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            animation: heroZoom 12s ease-in-out infinite alternate;
+        }
+
+        @keyframes heroZoom {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.06);
+            }
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(7,18,16,.88) 0%,
+                    rgba(7,18,16,.62) 45%,
+                    rgba(7,18,16,.18) 100%
+                );
+        }
+
+        .hero-container {
+            width: min(var(--max), calc(100% - 48px));
+            margin: auto;
+
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 760px;
+        }
+
+        .hero-eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            margin-bottom: 24px;
+
+            color: var(--gold-light);
+
+            font-size: 11px;
+            letter-spacing: 3px;
+            font-weight: 700;
+        }
+
+        .hero-eyebrow::before {
+            content: "";
+            width: 40px;
+            height: 1px;
+            background: var(--gold-light);
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(52px, 7vw, 96px);
+
+            font-weight: 500;
+            line-height: .98;
+
+            letter-spacing: -3px;
+        }
+
+        .hero h1 span {
+            color: var(--gold-light);
+        }
+
+        .hero-description {
+            max-width: 650px;
+
+            margin-top: 30px;
+
+            color: rgba(255,255,255,.78);
+
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+
+            margin-top: 38px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 22px;
+
+            padding: 17px 22px;
+
+            background: var(--gold);
+            color: white;
+
+            border-radius: 8px;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            transition: .3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            background: var(--gold-light);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+
+            padding: 17px 22px;
+
+            border: 1px solid rgba(255,255,255,.35);
+            border-radius: 8px;
+
+            color: white;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            transition: .3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,.1);
+        }
+
+
+        /* =========================================
+           STORY
+        ========================================= */
+
+        .story-grid {
+            display: grid;
+
+            grid-template-columns: .85fr 1.15fr;
+
+            gap: 80px;
+
+            align-items: start;
+        }
+
+        .story-sticky {
+            position: sticky;
+            top: 130px;
+        }
+
+        .story-title {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(38px, 5vw, 62px);
+
+            line-height: 1.08;
+
+            font-weight: 500;
+        }
+
+        .story-content p {
+            margin-bottom: 22px;
+
+            color: #5e6864;
+
+            font-size: 16px;
+            line-height: 1.9;
+        }
+
+        .story-subtitle {
+            margin: 38px 0 15px;
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 28px;
+
+            color: var(--dark);
+        }
+
+        .quote-box {
+            margin-top: 40px;
+
+            padding: 30px;
+
+            background: var(--cream-2);
+
+            border-left: 3px solid var(--gold);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 24px;
+            line-height: 1.5;
+        }
+
+
+        /* =========================================
+           DESTINATIONS
+        ========================================= */
+
+        .destination-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 24px;
+        }
+
+        .destination-card {
+            position: relative;
+
+            min-height: 540px;
+
+            overflow: hidden;
+
+            border-radius: 18px;
+
+            color: white;
+        }
+
+        .destination-card img {
+            position: absolute;
+            inset: 0;
+
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: transform .7s ease;
+        }
+
+        .destination-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .destination-overlay {
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    0deg,
+                    rgba(7,18,16,.9),
+                    rgba(7,18,16,.08) 70%
+                );
+        }
+
+        .destination-content {
+            position: absolute;
+
+            left: 32px;
+            right: 32px;
+            bottom: 30px;
+        }
+
+        .destination-content small {
+            color: var(--gold-light);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 3px;
+        }
+
+        .destination-content h3 {
+            margin: 8px 0 15px;
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 42px;
+            font-weight: 500;
+        }
+
+        .destination-content p {
+            color: rgba(255,255,255,.75);
+
+            line-height: 1.7;
+
+            font-size: 14px;
+        }
+
+        .destination-list {
+            margin-top: 20px;
+
+            display: flex;
+            flex-wrap: wrap;
+
+            gap: 8px;
+        }
+
+        .destination-list span {
+            padding: 8px 11px;
+
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 30px;
+
+            font-size: 10px;
+
+            background: rgba(255,255,255,.06);
+        }
+
+
+        /* =========================================
+           EXPERIENCE
+        ========================================= */
+
+        .experience-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 70px;
+        }
+
+        .experience-text p {
+            color: rgba(255,255,255,.68);
+
+            font-size: 16px;
+            line-height: 1.9;
+
+            margin-bottom: 22px;
+        }
+
+        .offer-list {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 15px;
+
+            margin-top: 35px;
+        }
+
+        .offer-item {
+            padding: 18px;
+
+            border: 1px solid rgba(255,255,255,.10);
+
+            border-radius: 12px;
+
+            color: rgba(255,255,255,.8);
+
+            font-size: 13px;
+        }
+
+        .offer-item::before {
+            content: "✓";
+
+            color: var(--gold-light);
+
+            margin-right: 8px;
+        }
+
+        .why-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 14px;
+        }
+
+        .why-card {
+            padding: 25px;
+
+            border-radius: 14px;
+
+            background: rgba(255,255,255,.05);
+
+            border: 1px solid rgba(255,255,255,.08);
+        }
+
+        .why-number {
+            color: var(--gold-light);
+
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .why-card h3 {
+            margin: 13px 0 8px;
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 23px;
+
+            font-weight: 500;
+        }
+
+        .why-card p {
+            color: rgba(255,255,255,.58);
+
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+
+        /* =========================================
+           FLEET
+        ========================================= */
+
+        .fleet-intro {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+
+            gap: 30px;
+
+            margin-bottom: 50px;
+        }
+
+        .fleet-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 20px;
+        }
+
+        .fleet-card {
+            padding: 28px;
+
+            background: white;
+
+            border: 1px solid var(--border);
+
+            border-radius: 16px;
+
+            transition: .3s ease;
+        }
+
+        .fleet-card:hover {
+            transform: translateY(-6px);
+
+            box-shadow: 0 20px 50px rgba(20,35,31,.08);
+        }
+
+        .fleet-icon {
+            width: 52px;
+            height: 52px;
+
+            display: grid;
+            place-items: center;
+
+            margin-bottom: 25px;
+
+            background: var(--cream-2);
+
+            border-radius: 50%;
+
+            font-size: 22px;
+        }
+
+        .fleet-card small {
+            color: var(--gold);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .fleet-card h3 {
+            margin: 8px 0 12px;
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 26px;
+
+            font-weight: 500;
+        }
+
+        .fleet-card p {
+            color: var(--muted);
+
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .fleet-card a {
+            display: inline-flex;
+
+            margin-top: 20px;
+
+            color: var(--gold);
+
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+
+        /* =========================================
+           CRUISE DETAILS
+        ========================================= */
+
+        .cruise-tabs {
+            display: flex;
+
+            gap: 10px;
+
+            margin-bottom: 45px;
+        }
+
+        .cruise-tab {
+            padding: 13px 20px;
+
+            border: 1px solid rgba(255,255,255,.15);
+
+            border-radius: 30px;
+
+            background: transparent;
+            color: rgba(255,255,255,.65);
+
+            cursor: pointer;
+
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .cruise-tab.active {
+            background: var(--gold);
+
+            border-color: var(--gold);
+
+            color: white;
+        }
+
+        .cruise-panel {
+            display: none;
+        }
+
+        .cruise-panel.active {
+            display: block;
+
+            animation: fadeUp .5s ease;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .cruise-header {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 60px;
+
+            margin-bottom: 50px;
+        }
+
+        .cruise-header h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 42px;
+
+            font-weight: 500;
+        }
+
+        .cruise-header p {
+            color: rgba(255,255,255,.65);
+
+            line-height: 1.8;
+        }
+
+        .time-cards {
+            display: grid;
+
+            grid-template-columns: repeat(2,1fr);
+
+            gap: 12px;
+        }
+
+        .time-card {
+            padding: 18px;
+
+            background: rgba(255,255,255,.05);
+
+            border: 1px solid rgba(255,255,255,.08);
+
+            border-radius: 12px;
+        }
+
+        .time-card span {
+            display: block;
+
+            color: var(--gold-light);
+
+            font-size: 10px;
+            letter-spacing: 1px;
+
+            margin-bottom: 6px;
+        }
+
+        .time-card strong {
+            font-size: 14px;
+        }
+
+        .timeline {
+            position: relative;
+
+            display: grid;
+
+            gap: 18px;
+        }
+
+        .timeline::before {
+            content: "";
+
+            position: absolute;
+
+            left: 10px;
+            top: 15px;
+            bottom: 15px;
+
+            width: 1px;
+
+            background: rgba(255,255,255,.15);
+        }
+
+        .timeline-item {
+            position: relative;
+
+            display: grid;
+
+            grid-template-columns: 110px 1fr;
+
+            gap: 25px;
+
+            padding-left: 0;
+        }
+
+        .timeline-time {
+            color: var(--gold-light);
+
+            font-size: 11px;
+            font-weight: 700;
+
+            text-align: right;
+        }
+
+        .timeline-content {
+            position: relative;
+
+            padding-left: 25px;
+
+            color: rgba(255,255,255,.68);
+
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .timeline-content::before {
+            content: "";
+
+            position: absolute;
+
+            left: -5px;
+            top: 7px;
+
+            width: 10px;
+            height: 10px;
+
+            border-radius: 50%;
+
+            background: var(--gold);
+        }
+
+        .timeline-content strong {
+            display: block;
+
+            color: white;
+
+            margin-bottom: 4px;
+        }
+
+        .early-note {
+            margin-top: 45px;
+
+            padding: 25px;
+
+            background: rgba(223,189,120,.08);
+
+            border: 1px solid rgba(223,189,120,.2);
+
+            border-radius: 12px;
+        }
+
+        .early-note strong {
+            color: var(--gold-light);
+        }
+
+        .early-note p {
+            margin-top: 8px;
+
+            color: rgba(255,255,255,.65);
+
+            line-height: 1.7;
+
+            font-size: 13px;
+        }
+
+
+        /* =========================================
+           FOOD
+        ========================================= */
+
+        .food-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 25px;
+        }
+
+        .food-card {
+            padding: 30px;
+
+            background: white;
+
+            border: 1px solid var(--border);
+
+            border-radius: 16px;
+        }
+
+        .food-card h3 {
+            margin-bottom: 20px;
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 28px;
+
+            font-weight: 500;
+        }
+
+        .food-card ul {
+            list-style: none;
+        }
+
+        .food-card li {
+            padding: 9px 0;
+
+            border-bottom: 1px solid var(--border);
+
+            color: var(--muted);
+
+            font-size: 13px;
+        }
+
+        .food-card li::before {
+            content: "•";
+
+            color: var(--gold);
+
+            margin-right: 10px;
+        }
+
+        .food-note {
+            margin-top: 25px;
+
+            color: var(--muted);
+
+            font-size: 12px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =========================================
+           CONTACT
+        ========================================= */
+
+        .contact-grid {
+            display: grid;
+
+            grid-template-columns: .8fr 1.2fr;
+
+            gap: 70px;
+
+            align-items: start;
+        }
+
+        .contact-info p {
+            color: rgba(255,255,255,.65);
+
+            line-height: 1.8;
+
+            margin-top: 20px;
+        }
+
+        .contact-details {
+            margin-top: 35px;
+        }
+
+        .contact-detail {
+            padding: 16px 0;
+
+            border-bottom: 1px solid rgba(255,255,255,.10);
+        }
+
+        .contact-detail small {
+            display: block;
+
+            color: var(--gold-light);
+
+            font-size: 9px;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 5px;
+        }
+
+        .contact-detail span {
+            color: rgba(255,255,255,.75);
+
+            font-size: 14px;
+        }
+
+        .inquiry-form {
+            padding: 35px;
+
+            background: white;
+
+            border-radius: 18px;
+        }
+
+        .form-grid {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+
+            gap: 7px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            color: #53605c;
+
+            font-size: 11px;
+            font-weight: 700;
+
+            letter-spacing: .5px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+
+            padding: 14px 15px;
+
+            border: 1px solid var(--border);
+
+            border-radius: 8px;
+
+            background: #faf9f5;
+
+            outline: none;
+
+            font-size: 13px;
+
+            color: var(--dark);
+        }
+
+        .form-group textarea {
+            min-height: 110px;
+
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .form-submit {
+            width: 100%;
+
+            margin-top: 20px;
+
+            padding: 16px;
+
+            border: 0;
+            border-radius: 8px;
+
+            background: var(--dark);
+            color: white;
+
+            cursor: pointer;
+
+            font-size: 13px;
+            font-weight: 700;
+
+            transition: .3s ease;
+        }
+
+        .form-submit:hover {
+            background: var(--gold);
+        }
+
+
+        /* =========================================
+           FOOTER
+        ========================================= */
+
+        footer {
+            padding: 50px 0 25px;
+
+            background: #0b1210;
+
+            color: white;
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns: 1.5fr 1fr 1fr;
+
+            gap: 50px;
+
+            padding-bottom: 45px;
+
+            border-bottom: 1px solid rgba(255,255,255,.1);
+        }
+
+        .footer-brand strong {
+            font-family: "Playfair Display", serif;
+
+            font-size: 28px;
+
+            letter-spacing: 3px;
+        }
+
+        .footer-brand p {
+            max-width: 400px;
+
+            margin-top: 15px;
+
+            color: rgba(255,255,255,.5);
+
+            line-height: 1.8;
+
+            font-size: 13px;
+        }
+
+        .footer-column h4 {
+            margin-bottom: 18px;
+
+            color: var(--gold-light);
+
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+        .footer-column a {
+            display: block;
+
+            margin-bottom: 10px;
+
+            color: rgba(255,255,255,.58);
+
+            font-size: 13px;
+        }
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 20px;
+
+            padding-top: 20px;
+
+            color: rgba(255,255,255,.4);
+
+            font-size: 11px;
+        }
+
+
+        /* =========================================
+           WHATSAPP FLOAT
+        ========================================= */
+
+        .whatsapp-float {
+            position: fixed;
+
+            right: 22px;
+            bottom: 22px;
+
+            z-index: 999;
+
+            width: 58px;
+            height: 58px;
+
+            display: grid;
+            place-items: center;
+
+            border-radius: 50%;
+
+            background: #25D366;
+            color: white;
+
+            box-shadow: 0 10px 30px rgba(0,0,0,.2);
+
+            font-size: 24px;
+
+            transition: .3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+        }
+
+
+        /* =========================================
+           RESPONSIVE
+        ========================================= */
+
+        @media (max-width: 1000px) {
+
+            .desktop-nav,
+            .header-button {
+                display: none;
+            }
+
+            .menu-button {
+                display: block;
+            }
+
+            .story-grid,
+            .experience-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .story-sticky {
+                position: static;
+            }
+
+            .fleet-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cruise-header {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+        }
+
+
+        @media (max-width: 700px) {
+
+            .container,
+            .header-container,
+            .hero-container {
+                width: min(100% - 30px, var(--max));
+            }
+
+            .section {
+                padding: 75px 0;
+            }
+
+            .header-container {
+                height: 72px;
+            }
+
+            .mobile-menu {
+                top: 72px;
+            }
+
+            .hero {
+                min-height: 760px;
+            }
+
+            .hero h1 {
+                font-size: clamp(48px, 15vw, 70px);
+
+                letter-spacing: -2px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                justify-content: center;
+            }
+
+            .destination-grid,
+            .fleet-grid,
+            .food-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .destination-card {
+                min-height: 470px;
+            }
+
+            .destination-content h3 {
+                font-size: 36px;
+            }
+
+            .offer-list,
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cruise-tabs {
+                flex-wrap: wrap;
+            }
+
+            .time-cards {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .timeline-item {
+                grid-template-columns: 80px 1fr;
+
+                gap: 15px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full {
+                grid-column: auto;
+            }
+
+            .inquiry-form {
+                padding: 22px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+        }
+
+
+        @media (max-width: 420px) {
+
+            .brand strong {
+                font-size: 20px;
+            }
+
+            .brand span {
+                font-size: 7px;
+                letter-spacing: 2px;
+            }
+
+            .hero h1 {
+                font-size: 47px;
+            }
+
+            .section-title {
+                font-size: 40px;
+            }
+
+            .time-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-item {
+                grid-template-columns: 1fr;
+                gap: 5px;
+            }
+
+            .timeline-time {
+                text-align: left;
+            }
+
+        }
+
+
+
+
+
+
+/* ============================================
+   KAYAL CRUISE — MODERN LUXURY STYLE
+   Clean layout • Elegant cards • Bold buttons
+============================================ */
+
+#fleet {
+    --kc-green: #064e38;
+    --kc-deep: #033b2a;
+    --kc-gold: #c29b45;
+    --kc-cream: #faf9f3;
+    --kc-text: #34483d;
+    --kc-muted: #78837b;
+
+    padding: 90px 0;
+    overflow: hidden;
+    background: #fff;
+    color: var(--kc-text);
+}
+
+#fleet *,
+#fleet *::before,
+#fleet *::after {
+    box-sizing: border-box;
+}
+
+/* SECTION INTRO */
+
+#fleet .fleet-intro {
+    margin-bottom: 15px;
+}
+
+#fleet .eyebrow {
+    margin-bottom: 14px;
+    color: var(--kc-gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+#fleet .section-title {
+    max-width: 760px;
+    margin: 0;
+    color: var(--kc-deep);
+    font-size: clamp(32px, 4.5vw, 50px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1.2px;
+}
+
+#fleet .section-description {
+    max-width: 720px;
+    margin-top: 18px;
+    color: var(--kc-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* ============================================
+   LEIA CRUISE — FEATURED EXPERIENCE
+============================================ */
+
+#fleet .leia-feature {
+    position: relative;
+    margin: 45px 0 95px;
+    padding: clamp(30px, 5vw, 65px);
+    overflow: hidden;
+    border-radius: 8px 70px 8px 8px;
+    background:
+        radial-gradient(
+            circle at 95% 10%,
+            rgba(194, 155, 69, .17),
+            transparent 32%
+        ),
+        linear-gradient(120deg, #f1f5e9, #fbfaf4 65%, #e6eee1);
+}
+
+#fleet .leia-feature::after {
+    position: absolute;
+    right: -55px;
+    bottom: -100px;
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(6, 78, 56, .12);
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+}
+
+#fleet .leia-feature-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+#fleet .leia-label {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #98762c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+#fleet .leia-feature h3 {
+    margin: 0 0 16px;
+    color: var(--kc-green);
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.1;
+}
+
+#fleet .leia-feature p {
+    max-width: 680px;
+    color: #637267;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+#fleet .leia-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin: 32px 0;
+}
+
+#fleet .leia-stats > div {
+    min-width: 140px;
+    padding: 4px 25px;
+    border-left: 2px solid rgba(194, 155, 69, .65);
+}
+
+#fleet .leia-stats > div:first-child {
+    padding-left: 0;
+    border-left: 0;
+}
+
+#fleet .leia-stats strong,
+#fleet .leia-stats span {
+    display: block;
+}
+
+#fleet .leia-stats strong {
+    color: var(--kc-green);
+    font-size: 15px;
+}
+
+#fleet .leia-stats span {
+    margin-top: 7px;
+    color: var(--kc-muted);
+    font-size: 12px;
+}
+
+#fleet .leia-feature .leia-amenities {
+    color: var(--kc-text);
+    font-size: 14px;
+}
+
+/* ============================================
+   PACKAGE SECTION HEADING
+============================================ */
+
+#fleet .package-heading {
+    max-width: 760px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+#fleet .package-heading .section-title {
+    margin: 0 auto;
+}
+
+#fleet .package-heading .section-description {
+    margin: 15px auto 0;
+}
+
+/* ============================================
+   PACKAGE GRID
+============================================ */
+
+#fleet .cruise-package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 28px;
+}
+
+/* ============================================
+   MENU CARDS — MINIMAL RESORT STYLE
+============================================ */
+
+#fleet .cruise-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    padding: 30px 28px;
+    overflow: hidden;
+    border: 1px solid #eceee6;
+    border-radius: 5px 28px 5px 5px;
+    background: var(--kc-cream);
+    box-shadow: 0 8px 25px rgba(19, 54, 39, .035);
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+#fleet .cruise-card::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 55px;
+    height: 3px;
+    background: var(--kc-gold);
+    content: "";
+    transition: width .3s ease;
+}
+
+#fleet .cruise-card:hover {
+    transform: translateY(-6px);
+    border-color: #d8dfd2;
+    box-shadow: 0 18px 40px rgba(19, 54, 39, .09);
+}
+
+#fleet .cruise-card:hover::before {
+    width: 100%;
+}
+
+/* Package top row */
+
+#fleet .package-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+#fleet .package-type {
+    color: #94752e;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    line-height: 1.6;
+}
+
+#fleet .package-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #e7eee1;
+    font-size: 22px;
+    transition: transform .3s ease;
+}
+
+#fleet .cruise-card:hover .package-icon {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+/* Package title */
+
+#fleet .cruise-card h3 {
+    margin: 0 0 12px;
+    color: var(--kc-green);
+    font-size: 24px;
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -.5px;
+}
+
+#fleet .package-description {
+    margin: 0 0 26px;
+    color: var(--kc-muted);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* Menu category headings */
+
+#fleet .cruise-card h4 {
+    margin: 23px 0 10px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #e5e9df;
+    color: var(--kc-green);
+    font-size: 14px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+/* Menu items */
+
+#fleet .cruise-card ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+#fleet .cruise-card li {
+    margin-bottom: 8px;
+    padding-left: 3px;
+    color: #59675d;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+#fleet .cruise-card li::marker {
+    color: var(--kc-gold);
+}
+
+#fleet .cruise-card li:last-child {
+    margin-bottom: 0;
+}
+
+/* ============================================
+   PREMIUM CALL-TO-ACTION BUTTONS
+============================================ */
+
+#fleet .fleet-enquire,
+#fleet .cruise-card > a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 52px;
+    margin-top: auto;
+    padding: 15px 22px;
+    overflow: hidden;
+    border: 1px solid var(--kc-green);
+    border-radius: 100px;
+    background: var(--kc-green);
+    color: #fff !important;
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none !important;
+    box-shadow: 0 6px 15px rgba(6, 78, 56, .12);
+    transition:
+        background .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease,
+        transform .25s ease;
+}
+
+/* Arrow indicator */
+
+#fleet .fleet-enquire::after,
+#fleet .cruise-card > a::after {
+    content: "↗";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .15);
+    font-size: 16px;
+    line-height: 1;
+    transition:
+        transform .25s ease,
+        background .25s ease;
+}
+
+#fleet .fleet-enquire:hover,
+#fleet .cruise-card > a:hover {
+    transform: translateY(-3px);
+    border-color: var(--kc-deep);
+    background: var(--kc-deep);
+    color: #fff !important;
+    box-shadow: 0 12px 24px rgba(6, 78, 56, .22);
+}
+
+#fleet .fleet-enquire:hover::after,
+#fleet .cruise-card > a:hover::after {
+    transform: translate(2px, -2px);
+    background: rgba(255, 255, 255, .25);
+}
+
+/* Give menu cards equal-height buttons */
+
+#fleet .cruise-card > a {
+    align-self: flex-start;
+    margin-top: auto;
+    margin-top: 30px;
+}
+
+/* Button focus for keyboard users */
+
+#fleet .fleet-enquire:focus-visible,
+#fleet .cruise-card > a:focus-visible {
+    outline: 3px solid var(--kc-gold);
+    outline-offset: 4px;
+}
+
+/* ============================================
+   MENU NOTE
+============================================ */
+
+#fleet .fleet-note {
+    margin: 35px 0 0;
+    padding: 18px 22px;
+    border-left: 3px solid var(--kc-gold);
+    background: #f6f6ef;
+    color: var(--kc-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ============================================
+   TABLET
+============================================ */
+
+@media (max-width: 1024px) {
+    #fleet {
+        padding: 75px 0;
+    }
+
+    #fleet .cruise-package-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    #fleet .cruise-card {
+        padding: 26px 23px;
+    }
+
+    #fleet .leia-feature {
+        margin-bottom: 75px;
+    }
+}
+
+/* ============================================
+   MOBILE
+============================================ */
+
+@media (max-width: 600px) {
+    #fleet {
+        padding: 58px 0;
+    }
+
+    #fleet .section-title {
+        font-size: clamp(29px, 8vw, 36px);
+        letter-spacing: -.7px;
+    }
+
+    #fleet .section-description {
+        font-size: 14px;
+    }
+
+    #fleet .leia-feature {
+        margin: 30px 0 60px;
+        padding: 27px 21px;
+        border-radius: 6px 42px 6px 6px;
+    }
+
+    #fleet .leia-feature h3 {
+        font-size: 39px;
+    }
+
+    #fleet .leia-feature p {
+        font-size: 14px;
+    }
+
+    #fleet .leia-stats {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 8px;
+    }
+
+    #fleet .leia-stats > div {
+        min-width: 0;
+        padding: 3px 10px;
+        border-left: 2px solid rgba(194, 155, 69, .65);
+    }
+
+    #fleet .leia-stats > div:first-child {
+        padding-left: 10px;
+        border-left: 2px solid rgba(194, 155, 69, .65);
+    }
+
+    #fleet .package-heading {
+        margin-bottom: 32px;
+        text-align: left;
+    }
+
+    #fleet .package-heading .section-title,
+    #fleet .package-heading .section-description {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    #fleet .cruise-package-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    #fleet .cruise-card {
+        padding: 27px 22px;
+        border-radius: 5px 25px 5px 5px;
+    }
+
+    #fleet .cruise-card h3 {
+        font-size: 23px;
+    }
+
+    #fleet .cruise-card li {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    #fleet .fleet-enquire,
+    #fleet .cruise-card > a {
+        width: 100%;
+        min-height: 54px;
+        padding: 14px 18px;
+        justify-content: space-between;
+        font-size: 13px;
+    }
+
+    #fleet .fleet-note {
+        margin-top: 25px;
+        padding: 15px;
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY
+============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    #fleet *,
+    #fleet *::before,
+    #fleet *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    #fleet .cruise-card:hover,
+    #fleet .fleet-enquire:hover,
+    #fleet .cruise-card > a:hover {
+        transform: none;
+    }
+}
+
+/* FIX: MAKE KAYAL CRUISE BUTTONS VISIBLE */
+
+#fleet .fleet-enquire,
+#fleet .cruise-card > a,
+#fleet a.fleet-enquire,
+#fleet .cruise-card a {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 54px;
+    margin-top: 28px;
+    padding: 15px 20px;
+
+    background-color: #075438 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+
+    border: 2px solid #075438 !important;
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none !important;
+
+    position: relative;
+    z-index: 5;
+    overflow: visible;
+    cursor: pointer;
+
+    box-shadow: 0 6px 18px rgba(7, 84, 56, 0.22) !important;
+    transition: all 0.25s ease;
+}
+
+/* Arrow */
+
+#fleet .fleet-enquire::after,
+#fleet .cruise-card > a::after,
+#fleet .cruise-card a::after {
+    content: "→";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff !important;
+    border-radius: 50%;
+    font-size: 19px;
+    line-height: 1;
+}
+
+/* Hover */
+
+#fleet .fleet-enquire:hover,
+#fleet .cruise-card > a:hover,
+#fleet .cruise-card a:hover {
+    background-color: #b18b35 !important;
+    border-color: #b18b35 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 9px 22px rgba(7, 84, 56, 0.24) !important;
+}
+
+/* Prevent parent styles from clipping buttons */
+
+#fleet .cruise-card {
+    overflow: visible;
+}
+
+#fleet .cruise-card > a:last-child {
+    margin-top: 28px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    #fleet .fleet-enquire,
+    #fleet .cruise-card > a,
+    #fleet .cruise-card a {
+        min-height: 56px;
+        padding: 14px 18px;
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   KAYAL CRUISE — ISOLATED BUTTON FIX
+========================================= */
+
+#fleet .cruise-card > a,
+#fleet .leia-feature-content > a.fleet-enquire {
+    all: unset;
+    box-sizing: border-box !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+
+    width: 100% !important;
+    min-height: 54px !important;
+    margin: 28px 0 0 !important;
+    padding: 13px 20px !important;
+
+    background: #075438 !important;
+    color: #ffffff !important;
+
+    border: 1px solid #075438 !important;
+    border-radius: 50px !important;
+
+    font-family: inherit !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+    text-align: left !important;
+    text-decoration: none !important;
+
+    cursor: pointer !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 10 !important;
+
+    box-shadow: 0 5px 16px rgba(7, 84, 56, 0.18) !important;
+    transition: background 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease !important;
+}
+
+/* Add the arrow without relying on inherited icon styles */
+
+#fleet .cruise-card > a::after,
+#fleet .leia-feature-content > a.fleet-enquire::after {
+    content: "→" !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 28px !important;
+
+    width: 28px !important;
+    height: 28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: rgba(255, 255, 255, 0.18) !important;
+    color: #ffffff !important;
+    border: 0 !important;
+    border-radius: 50% !important;
+
+    font-size: 19px !important;
+    line-height: 1 !important;
+}
+
+/* Hover state */
+
+#fleet .cruise-card > a:hover,
+#fleet .leia-feature-content > a.fleet-enquire:hover {
+    background: #b18b35 !important;
+    color: #ffffff !important;
+    border-color: #b18b35 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 9px 22px rgba(7, 84, 56, 0.22) !important;
+}
+
+/* Keep the button inside each card */
+
+#fleet .cruise-card {
+    min-width: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+#fleet .cruise-card > a:last-child {
+    align-self: stretch !important;
+}
+
+@media (max-width: 600px) {
+    #fleet .cruise-card > a,
+    #fleet .leia-feature-content > a.fleet-enquire {
+        min-height: 54px !important;
+        padding: 13px 17px !important;
+        font-size: 13px !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+        
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     HEADER
+========================================= -->
+
+<header class="site-header" id="header">
+
+    <div class="header-container">
+
+       <a href="#home" class="brand">
+    <img src="logo.png" alt="Kayal Cruise Logo">
+</a>
+
+
+        <nav class="desktop-nav">
+
+            <a href="#home" class="nav-link">Home</a>
+
+            <a href="#story" class="nav-link">Our Story</a>
+
+            <a href="#destinations" class="nav-link">Destinations</a>
+
+            <a href="#fleet" class="nav-link">Our Fleet</a>
+
+
+
+            <a href="#food" class="nav-link">Food</a>
+
+        </nav>
+
+
+        <a href="#contact" class="header-button">
+            Enquire Now
+        </a>
+
+
+        <button class="menu-button" id="menuButton">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================
+     MOBILE MENU
+========================================= -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+    <a href="#home">Home</a>
+
+    <a href="#story">Our Story</a>
+
+    <a href="#destinations">Destinations</a>
+
+    <a href="#fleet">Our Fleet</a>
+
+   
+
+    <a href="#food">Food</a>
+
+    <a href="#contact">Contact</a>
+
+    <!-- WHATSAPP CONTACT -->
+    <a
+        href="https://wa.me/919539006660"
+        target="_blank"
+        class="mobile-whatsapp">
+
+        Chat on WhatsApp ↗
+
+    </a>
+
+</div>
+
+
+<!-- =========================================
+     HERO
+========================================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-bg">
+
+        <!-- REPLACE WITH ACTUAL KAYAL CRUISE IMAGE -->
+
+    <img src="5bedluxury.jpeg"
+     alt="Alappuzha Backwaters Houseboat">
+
+    </div>
+
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <div class="hero-eyebrow">
+                HOUSEBOAT CRUISES IN KERALA
+            </div>
+
+
+            <h1>
+                Experience Kerala
+                <span>on the water.</span>
+            </h1>
+
+
+            <p class="hero-description">
+
+                Cruise through the serene backwaters of Alleppey and
+                Kumarakom aboard a traditional-inspired Kerala houseboat,
+                where timeless village life meets modern comfort.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#cruises"
+                    class="btn-primary">
+
+                    Explore Cruises
+
+                    <span>↗</span>
+
+                </a>
+
+
+                <!-- WHATSAPP CONTACT -->
+
+                <a
+                    href="https://wa.me/919539006660?text=Hello%20Kayal%20Cruise,%20I%20would%20like%20to%20know%20more%20about%20your%20houseboat%20cruises."
+                    target="_blank"
+                    class="btn-secondary">
+
+                    Plan Your Journey ↗
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     STORY
+========================================= -->
+
+<section class="section" id="story">
+
+    <div class="container">
+
+        <div class="story-grid">
+
+
+            <div class="story-sticky">
+
+                <div class="eyebrow">
+                    THE STORY
+                </div>
+
+                <h2 class="story-title">
+                    Discover the story behind Kerala's houseboats.
+                </h2>
+
+            </div>
+
+
+            <div class="story-content">
+
+                <p>
+                    The backwaters of Kerala are more than a beautiful
+                    destination—they are a living part of Alleppey's history
+                    and culture.
+                </p>
+
+                <p>
+                    Among the most iconic symbols of this unique landscape
+                    is the Kettuvallam, the traditional boat that gradually
+                    transformed from a humble cargo vessel into the elegant
+                    houseboats Kerala is famous for today.
+                </p>
+
+
+                <h3 class="story-subtitle">
+                    The Beginning — The Era of Kettuvallam
+                </h3>
+
+                <p>
+                    Traditional Kettuvallams were large wooden boats primarily
+                    used to transport rice, coconut, spices and other
+                    agricultural goods through Kerala's extensive network
+                    of canals, rivers and backwaters.
+                </p>
+
+                <p>
+                    Constructed using wooden planks and traditional
+                    techniques, these boats were designed without nails
+                    in many parts of their construction.
+                </p>
+
+                <p>
+                    Coir ropes and natural materials were traditionally
+                    used to join and secure the wooden structure—giving
+                    the Kettuvallam its name, commonly understood as a
+                    "tied boat."
+                </p>
+
+                <p>
+                    For generations, these boats were an essential part
+                    of everyday life in the backwater villages.
+                </p>
+
+
+                <h3 class="story-subtitle">
+                    From Kettuvallam to Houseboats
+                </h3>
+
+                <p>
+                    As roads and modern transportation developed, the
+                    traditional cargo Kettuvallam gradually became less
+                    important for commercial transportation.
+                </p>
+
+                <p>
+                    But the story of the Kettuvallam did not end there.
+                </p>
+
+                <p>
+                    The unique structure, spacious design and connection
+                    with the waterways inspired a completely new concept—
+                    the Kerala houseboat.
+                </p>
+
+                <p>
+                    Kettuvallam began to be redesigned to accommodate
+                    people instead of goods. Simple sleeping areas,
+                    kitchens and basic facilities were introduced,
+                    allowing visitors to spend a night surrounded by
+                    the peaceful backwaters.
+                </p>
+
+
+                <div class="quote-box">
+
+                    "The backwaters, the villages and the timeless
+                    rhythm of Kerala life."
+
+                </div>
+
+
+                <h3 class="story-subtitle">
+                    Kerala's Houseboats Today
+                </h3>
+
+                <p>
+                    Today, houseboats range from traditional-style boats
+                    to premium floating accommodations with
+                    air-conditioned bedrooms, private bathrooms,
+                    elegant interiors, dining areas and modern amenities.
+                </p>
+
+                <p>
+                    Yet the heart of the experience remains unchanged:
+                    the backwaters, the villages and the timeless rhythm
+                    of Kerala life.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     DESTINATIONS
+========================================= -->
+
+<section class="section section-dark" id="destinations">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                TWO GREAT GATEWAYS
+            </div>
+
+            <h2 class="section-title">
+                Alleppey & Kumarakom
+            </h2>
+
+            <p class="section-description">
+                While Alleppey is famous for its extensive network of
+                canals and waterways, Kumarakom offers a different
+                backwater experience around the scenic Vembanad Lake.
+            </p>
+
+        </div>
+
+
+        <div class="destination-grid">
+
+
+            <!-- ALLEPPEY -->
+
+            <article class="destination-card">
+
+               <img src="1bedultraluxury.jpeg"
+     alt="Alappuzha Houseboat">
+
+                <div class="destination-overlay"></div>
+
+                <div class="destination-content">
+
+                    <small>ALAPPUZHA</small>
+
+                    <h3>Alleppey</h3>
+
+                    <p>
+                        Famous for its intricate network of canals,
+                        lagoons and lakes. Cruise through paddy fields,
+                        coconut groves, small villages and traditional
+                        waterways.
+                    </p>
+
+                    <div class="destination-list">
+
+                        <span>Backwaters</span>
+                        <span>Narrow Canals</span>
+                        <span>Paddy Fields</span>
+                        <span>Village Life</span>
+                        <span>Longer Cruises</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- KUMARAKOM -->
+
+            <article class="destination-card">
+
+                <img src="kumarakom.jpeg"
+     alt="Kumarakom Backwaters">
+
+                <div class="destination-overlay"></div>
+
+                <div class="destination-content">
+
+                    <small>VEMBANAD LAKE</small>
+
+                    <h3>Kumarakom</h3>
+
+                    <p>
+                        Experience beautiful lake views, birdlife,
+                        nature, peaceful surroundings and scenic
+                        village landscapes.
+                    </p>
+
+                    <div class="destination-list">
+
+                        <span>Vembanad Lake</span>
+                        <span>Lake Views</span>
+                        <span>Birdlife</span>
+                        <span>Nature</span>
+                        <span>Peaceful Cruise</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     ALLEPPEY EXPERIENCES
+========================================= -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                ALLEPPEY
+            </div>
+
+            <h2 class="section-title">
+                Things to experience
+            </h2>
+
+            <p class="section-description">
+                Alleppey offers travellers an opportunity to experience
+                Kerala from an entirely different perspective.
+                Here, roads give way to waterways and everyday life
+                unfolds along the banks.
+            </p>
+
+        </div>
+
+
+        <div class="fleet-grid">
+
+
+            <div class="fleet-card">
+
+                <div class="fleet-icon">🌴</div>
+
+                <small>01</small>
+
+                <h3>Alleppy's Backwaters</h3>
+
+                <p>
+                    Cruise through peaceful waterways surrounded by
+                    coconut palms, paddy fields and traditional villages.
+                </p>
+
+            </div>
+
+
+            <div class="fleet-card">
+
+                <div class="fleet-icon">🚣</div>
+
+                <small>02</small>
+
+                <h3>Traditional Village Life</h3>
+
+                <p>
+                    Watch fishermen at work, children travelling to school
+                    by boat and villagers working along the waterways.
+                </p>
+
+            </div>
+
+
+            <div class="fleet-card">
+
+                <div class="fleet-icon">⛪</div>
+
+                <small>03</small>
+
+                <h3>Historic Churches</h3>
+
+                <p>
+                    Discover beautiful churches and Christian heritage
+                    that form an important part of Alleppey's cultural
+                    landscape.
+                </p>
+
+            </div>
+
+
+            <div class="fleet-card">
+
+                <div class="fleet-icon">🛕</div>
+
+                <small>04</small>
+
+                <h3>Temples</h3>
+
+                <p>
+                    Experience Kerala's rich traditions, architecture
+                    and festivals through its historic temples.
+                </p>
+
+            </div>
+
+
+            <div class="fleet-card">
+
+                <div class="fleet-icon">🏁</div>
+
+                <small>05</small>
+
+                <h3>The Famous Snake Boat Race</h3>
+
+                <p>
+                    Vallam Kali is one of Kerala's spectacular cultural
+                    events. The famous Nehru Trophy Boat Race is held
+                    annually on Punnamada Lake.
+                </p>
+
+            </div>
+
+
+            <div class="fleet-card">
+
+                <div class="fleet-icon">🌊</div>
+
+                <small>06</small>
+
+                <h3>Alleppey Beach</h3>
+
+                <p>
+                    Enjoy the beautiful coastline, historic pier and
+                    Arabian Sea views at Alleppey Beach.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     KAYAL EXPERIENCE
+========================================= -->
+
+<section class="section section-dark">
+
+    <div class="container">
+
+        <div class="experience-grid">
+
+
+            <div class="experience-text">
+
+                <div class="eyebrow">
+                    THE KAYAL CRUISE EXPERIENCE
+                </div>
+
+                <h2 class="section-title">
+                    More than simply staying on a boat.
+                </h2>
+
+                <p style="margin-top:25px;">
+                    At Kayal Cruise, we believe a houseboat journey should
+                    be more than simply staying on a boat.
+                </p>
+
+                <p>
+                    It should be an experience. From the moment you arrive,
+                    our team focuses on making your journey comfortable,
+                    enjoyable and memorable.
+                </p>
+
+
+                <div class="offer-list">
+
+                    <div class="offer-item">
+                        Overnight houseboat cruises
+                    </div>
+
+                    <div class="offer-item">
+                        Day cruises
+                    </div>
+
+                    <div class="offer-item">
+                        Alleppey houseboats
+                    </div>
+
+                    <div class="offer-item">
+                        Kumarakom houseboats
+                    </div>
+
+                    <div class="offer-item">
+                        Traditional Kerala cuisine
+                    </div>
+
+                    <div class="offer-item">
+                        Comfortable accommodation
+                    </div>
+
+                    <div class="offer-item">
+                        Scenic backwater cruising
+                    </div>
+
+                    <div class="offer-item">
+                        Village and nature views
+                    </div>
+
+                    <div class="offer-item">
+                        Professional service
+                    </div>
+
+                    <div class="offer-item">
+                        Carefully planned cruise timings
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div>
+
+                <div class="eyebrow">
+                    WHY CHOOSE US
+                </div>
+
+                <div class="why-grid">
+
+
+                    <div class="why-card">
+
+                        <span class="why-number">01</span>
+
+                        <h3>
+                            Authentic Kerala Experience
+                        </h3>
+
+                        <p>
+                            Experience the backwaters, villages and culture
+                            that make Kerala unique.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <span class="why-number">02</span>
+
+                        <h3>
+                            Carefully Selected Houseboats
+                        </h3>
+
+                        <p>
+                            Choose from comfortable houseboats suitable
+                            for couples, families and groups.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <span class="why-number">03</span>
+
+                        <h3>
+                            Timely & Smooth Operations
+                        </h3>
+
+                        <p>
+                            Guests are requested to arrive 15 minutes before
+                            scheduled check-in to maintain the cruise schedule.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <span class="why-number">04</span>
+
+                        <h3>
+                            Traditional Food
+                        </h3>
+
+                        <p>
+                            Enjoy freshly prepared Kerala-style meals
+                            during your cruise.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <span class="why-number">05</span>
+
+                        <h3>
+                            Alleppey & Kumarakom
+                        </h3>
+
+                        <p>
+                            Choose the backwater destination that best
+                            suits your travel plan.
+                        </p>
+
+                    </div>
+
+
+                    <div class="why-card">
+
+                        <span class="why-number">06</span>
+
+                        <h3>
+                            Hospitality That Feels Personal
+                        </h3>
+
+                        <p>
+                            Our goal is to make your time on the backwaters
+                            comfortable, relaxing and memorable.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     KAYAL CRUISE — FLEET & PACKAGES
+========================================= -->
+
+<section class="section" id="fleet">
+    <div class="container">
+
+        <div class="fleet-intro">
+            <div>
+                <div class="eyebrow">KAYAL CRUISE EXPERIENCES</div>
+                <h2 class="section-title">
+                    Discover Your Perfect Backwater Escape.
+                </h2>
+            </div>
+        </div>
+
+        <p class="section-description" style="margin-bottom:35px;">
+            From relaxing day cruises with authentic Kerala cuisine
+            to luxurious overnight stays, discover a memorable
+            houseboat experience with Kayal Cruise.
+        </p>
+
+        <!-- LEIA LUXURY HOUSEBOAT -->
+
+        <div class="leia-feature">
+            <div class="leia-feature-content">
+                <span class="leia-label">FEATURED LUXURY HOUSEBOAT</span>
+                <h3>Leia Cruise</h3>
+                <p>
+                    Experience the beauty of Kerala's backwaters aboard
+                    Leia Cruise, a luxury houseboat featuring comfortable
+                    accommodation, modern amenities and open-air deck spaces.
+                </p>
+
+                <div class="leia-stats">
+                    <div>
+                        <strong>Luxury</strong>
+                        <span>Category</span>
+                    </div>
+                    <div>
+                        <strong>4 Bedrooms</strong>
+                        <span>As provided</span>
+                    </div>
+                    <div>
+                        <strong>Upper Deck</strong>
+                        <span>Open Sun Deck</span>
+                    </div>
+                </div>
+
+                <p class="leia-amenities">
+                    <strong>Amenities:</strong> Refrigerator, Wi-Fi,
+                    TV, all-time AC, hot water and toiletries.
+                </p>
+
+                <a href="#cruise-packages"
+                   class="fleet-enquire"
+                   onclick="enquireFleet('Leia Cruise Luxury Houseboat'); return false;">
+                    Enquire About Leia Cruise →
+                </a>
+            </div>
+        </div>
+ 
+
+       
+        <!-- CRUISE PACKAGES -->
+
+        <div id="cruise-packages" class="package-heading">
+            <div class="eyebrow">OUR CRUISE MENUS</div>
+            <h2 class="section-title">Choose Your Cruise Experience</h2>
+            <p class="section-description">
+                Enjoy freshly prepared food and scenic backwater views
+                with our vegetarian and non-vegetarian cruise packages.
+            </p>
+        </div>
+
+        <div class="fleet-grid cruise-package-grid">
+
+            <!-- 1. DAY PREMIUM NON-VEG -->
+
+            <article class="fleet-card cruise-card">
+                <div class="package-top">
+                    <span class="package-type">DAY CRUISE</span>
+                    <span class="package-icon">🍗</span>
+                </div>
+
+                <h3>Premium Non-Veg</h3>
+                <p class="package-description">
+                    A delightful day on the backwaters with traditional
+                    Kerala dishes and delicious seafood.
+                </p>
+
+                <h4>Welcome Drink</h4>
+                <ul>
+                    <li>Fresh juice or tender coconut</li>
+                </ul>
+
+                <h4>Starter</h4>
+                <ul>
+                    <li>Banana chips</li>
+                    <li>Tapioca fry</li>
+                </ul>
+
+                <h4>Lunch</h4>
+                <ul>
+                    <li>Kerala rice / plain rice</li>
+                    <li>Chapathi</li>
+                    <li>Dal fry, aviyal and sambar</li>
+                    <li>Thoran</li>
+                    <li>Alleppey chicken curry / roast</li>
+                    <li>Karimeen fry (pearl spot)</li>
+                    <li>Pappad, salad, pickle and raita</li>
+                </ul>
+
+                <h4>Dessert & Refreshments</h4>
+                <ul>
+                    <li>Vermicelli payasam</li>
+                    <li>Tea / coffee, banana fritters and cookies</li>
+                </ul>
+
+                <a href="#" onclick="enquireFleet('Day Cruise - Premium Non-Veg Menu'); return false;">
+                    Enquire Now →
+                </a>
+            </article>
+
+            <!-- 2. DAY VEG -->
+
+            <article class="fleet-card cruise-card">
+                <div class="package-top">
+                    <span class="package-type">DAY CRUISE</span>
+                    <span class="package-icon">🌿</span>
+                </div>
+
+                <h3>Vegetarian Menu</h3>
+                <p class="package-description">
+                    A traditional Kerala vegetarian meal with local
+                    flavours and refreshing drinks.
+                </p>
+
+                <h4>Welcome Drink & Starter</h4>
+                <ul>
+                    <li>Fresh juice or tender coconut</li>
+                    <li>Banana chips and tapioca fry</li>
+                </ul>
+
+                <h4>Lunch</h4>
+                <ul>
+                    <li>Kerala rice / plain rice</li>
+                    <li>Chapathi / Kerala porotta</li>
+                    <li>Dal fry, aviyal and sambar</li>
+                    <li>Chilly gobi</li>
+                    <li>Paneer butter masala</li>
+                    <li>Long beans mezhukupuratti</li>
+                    <li>Pappad, salad, pickle and raita</li>
+                </ul>
+
+                <h4>Dessert & Refreshments</h4>
+                <ul>
+                    <li>Vermicelli payasam</li>
+                    <li>Tea / coffee, banana fritters and cookies</li>
+                </ul>
+
+                <a href="#" onclick="enquireFleet('Day Cruise - Vegetarian Menu'); return false;">
+                    Enquire Now →
+                </a>
+            </article>
+
+            <!-- 3. DAY LUXURY NON-VEG -->
+
+            <article class="fleet-card cruise-card">
+                <div class="package-top">
+                    <span class="package-type">DAY CRUISE</span>
+                    <span class="package-icon">✨</span>
+                </div>
+
+                <h3>Luxury Non-Veg</h3>
+                <p class="package-description">
+                    A premium culinary experience featuring Kerala
+                    specialities, fresh seafood and traditional flavours.
+                </p>
+
+                <h4>Welcome Drink</h4>
+                <ul>
+                    <li>Fresh juice / tender coconut</li>
+                </ul>
+
+                <h4>Starter</h4>
+                <ul>
+                    <li>Kallappam with fish molly</li>
+                    <li>Or kappa with Alleppey fish curry</li>
+                </ul>
+
+                <h4>Lunch</h4>
+                <ul>
+                    <li>Kerala rice / plain rice</li>
+                    <li>Aviyal, thoran and banana / pineapple kalan</li>
+                    <li>Long beans mezhukupuratti</li>
+                    <li>Alleppey chicken curry / roast</li>
+                    <li>Karimeen fry (pearl spot)</li>
+                    <li>Prawns roast</li>
+                    <li>Pappad, salad, pickle and raita</li>
+                </ul>
+
+                <h4>Dessert & Refreshments</h4>
+                <ul>
+                    <li>Vermicelli payasam</li>
+                    <li>Tea / coffee, banana fritters and cookies</li>
+                </ul>
+
+                <a href="#" onclick="enquireFleet('Day Cruise - Luxury Non-Veg Menu'); return false;">
+                    Enquire Now →
+                </a>
+            </article>
+
+            <!-- 4. OVERNIGHT PREMIUM NON-VEG -->
+
+            <article class="fleet-card cruise-card">
+                <div class="package-top">
+                    <span class="package-type">OVERNIGHT CRUISE</span>
+                    <span class="package-icon">🌅</span>
+                </div>
+
+                <h3>Premium Non-Veg</h3>
+                <p class="package-description">
+                    Savour a complete overnight backwater getaway with
+                    lunch, evening refreshments, dinner and breakfast.
+                </p>
+
+                <h4>Welcome Drink</h4>
+                <ul>
+                    <li>Fresh juice / tender coconut</li>
+                </ul>
+
+                <h4>Lunch</h4>
+                <ul>
+                    <li>Kerala rice, chapathi and dal fry</li>
+                    <li>Aviyal, sambar and thoran</li>
+                    <li>Alleppey chicken curry / roast</li>
+                    <li>Karimeen fry (pearl spot)</li>
+                    <li>Prawns roast</li>
+                    <li>Pappad, salad, pickle and raita</li>
+                </ul>
+
+                <h4>Evening Refreshments</h4>
+                <ul>
+                    <li>Tea / coffee, banana fritters and cookies</li>
+                </ul>
+
+                <h4>Dinner</h4>
+                <ul>
+                    <li>Rice / fried rice / pulav</li>
+                    <li>Porotta / chapathi and dal fry</li>
+                    <li>Chilly gobi and paneer butter masala</li>
+                    <li>Long beans mezhukupuratti</li>
+                    <li>Alleppey fish curry and chicken 65 / curry</li>
+                    <li>Pappad, salad and pickle</li>
+                </ul>
+
+                <h4>Dessert & Breakfast</h4>
+                <ul>
+                    <li>Vermicelli payasam</li>
+                    <li>Cut fruits with ice cream</li>
+                    <li>Bread, butter, jam, juice, tea / coffee</li>
+                    <li>Egg to order and Kellogg's with milk</li>
+                    <li>One Kerala breakfast item on request</li>
+                </ul>
+
+                <a href="#" onclick="enquireFleet('Overnight Cruise - Premium Non-Veg Menu'); return false;">
+                    Enquire Now →
+                </a>
+            </article>
+
+            <!-- 5. OVERNIGHT LUXURY VEG -->
+
+            <article class="fleet-card cruise-card">
+                <div class="package-top">
+                    <span class="package-type">OVERNIGHT CRUISE</span>
+                    <span class="package-icon">🌱</span>
+                </div>
+
+                <h3>Luxury Vegetarian</h3>
+                <p class="package-description">
+                    A traditional vegetarian feast paired with an
+                    overnight stay surrounded by Kerala's backwaters.
+                </p>
+
+                <h4>Welcome Drink & Starter</h4>
+                <ul>
+                    <li>Fresh juice / tender coconut</li>
+                    <li>Appam with vegetable stew</li>
+                </ul>
+
+                <h4>Lunch — Banana Leaf</h4>
+                <ul>
+                    <li>Kerala rice / plain rice</li>
+                    <li>Inji curry, dal fry, aviyal and sambar</li>
+                    <li>Banana / pineapple kalan</li>
+                    <li>Thoran, olan, pachadi and kichadi</li>
+                    <li>Long beans mezhukupuratti</li>
+                    <li>Pappad, salad, pickle and raita</li>
+                </ul>
+
+                <h4>Dessert & Refreshments</h4>
+                <ul>
+                    <li>Vermicelli payasam</li>
+                    <li>Tea / coffee, banana fritters and cookies</li>
+                </ul>
+
+                <h4>Dinner</h4>
+                <ul>
+                    <li>Fried rice / pulav</li>
+                    <li>Kerala porotta / chapathi</li>
+                    <li>Chilly gobi and paneer butter masala</li>
+                    <li>Bhindi fry and dal fry</li>
+                    <li>Ice cream and cut fruits</li>
+                </ul>
+
+                <h4>Breakfast</h4>
+                <ul>
+                    <li>Bread, butter, jam, tea / coffee and fresh juice</li>
+                    <li>Seasonal fruits and cornflakes with milk</li>
+                    <li>One Kerala breakfast item on request</li>
+                    <li>Idli, dosa, idiyappam or poori masala</li>
+                </ul>
+
+                <a href="#" onclick="enquireFleet('Overnight Cruise - Luxury Vegetarian Menu'); return false;">
+                    Enquire Now →
+                </a>
+            </article>
+
+            <!-- 6. OVERNIGHT LUXURY NON-VEG -->
+
+            <article class="fleet-card cruise-card">
+                <div class="package-top">
+                    <span class="package-type">OVERNIGHT CRUISE</span>
+                    <span class="package-icon">⭐</span>
+                </div>
+
+                <h3>Luxury Non-Veg</h3>
+                <p class="package-description">
+                    Enjoy a luxurious overnight culinary journey with
+                    Kerala favourites, seafood, a hearty dinner and breakfast.
+                </p>
+
+                <h4>Welcome Drink & Lunch</h4>
+                <ul>
+                    <li>Fresh juice / tender coconut</li>
+                    <li>Kerala rice, chapathi and dal fry</li>
+                    <li>Aviyal, sambar and thoran</li>
+                    <li>Alleppey chicken curry / roast</li>
+                    <li>Karimeen fry (pearl spot)</li>
+                    <li>Pappad, salad, pickle and raita</li>
+                    <li>Vermicelli payasam</li>
+                </ul>
+
+                <h4>Evening Refreshments</h4>
+                <ul>
+                    <li>Tea / coffee, banana fritters and cookies</li>
+                </ul>
+
+                <h4>Dinner</h4>
+                <ul>
+                    <li>Fried rice</li>
+                    <li>Porotta / chapathi</li>
+                    <li>Paneer butter masala</li>
+                    <li>Long beans mezhukupuratti</li>
+                    <li>Alleppey fish curry</li>
+                    <li>Chicken 65 / curry</li>
+                    <li>Pappad, salad and pickle</li>
+                    <li>Cut fruits</li>
+                </ul>
+
+                <h4>Breakfast</h4>
+                <ul>
+                    <li>Bread, butter and jam</li>
+                    <li>Fresh juice and tea / coffee</li>
+                    <li>Egg to order</li>
+                    <li>One Kerala breakfast item on request</li>
+                    <li>Appam with egg roast, puttu with kadala or idli with sambar and chutney</li>
+                </ul>
+
+                <a href="#" onclick="enquireFleet('Overnight Cruise - Luxury Non-Veg Menu'); return false;">
+                    Enquire Now →
+                </a>
+            </article>
+
+        </div>
+
+        <p class="fleet-note">
+            Menu items may vary according to the selected package and
+            availability. Please contact us to confirm the final menu,
+            cruise duration, room arrangement and pricing.
+        </p>
+
+    </div>
+</section>
+
+
+
+
+
+
+<!-- =========================================
+     FOOD
+========================================= -->
+
+<section class="section" id="food">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                FOOD MENU
+            </div>
+
+            <h2 class="section-title">
+                A Taste of Kerala on the Backwaters
+            </h2>
+
+            <p class="section-description">
+                Food is an important part of the Kayal Cruise experience.
+                Our meals are prepared to give guests a taste of
+                traditional Kerala cuisine while enjoying the beauty
+                of the backwaters.
+            </p>
+
+        </div>
+
+
+        <div class="food-grid">
+
+
+            <div class="food-card">
+
+                <h3>Welcome Drink</h3>
+
+                <ul>
+
+                    <li>
+                        Tender coconut / seasonal welcome drink
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <h3>Lunch</h3>
+
+                <ul>
+
+                    <li>Rice</li>
+
+                    <li>Fish curry</li>
+
+                    <li>Chicken / other non-vegetarian preparation</li>
+
+                    <li>Vegetable side dishes</li>
+
+                    <li>Thoran</li>
+
+                    <li>Pickle</li>
+
+                    <li>Papad</li>
+
+                    <li>Salad</li>
+
+                    <li>Dessert</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <h3>Evening Refreshment</h3>
+
+                <ul>
+
+                    <li>Tea / Coffee</li>
+
+                    <li>Light snacks</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <h3>Dinner</h3>
+
+                <ul>
+
+                    <li>Rice / Chapati</li>
+
+                    <li>Curry</li>
+
+                    <li>Non-vegetarian preparation</li>
+
+                    <li>Vegetable side dishes</li>
+
+                    <li>Thoran</li>
+
+                    <li>Pickle</li>
+
+                    <li>Papad</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <h3>Breakfast</h3>
+
+                <ul>
+
+                    <li>Kerala-style breakfast</li>
+
+                    <li>Tea / Coffee</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <p class="food-note">
+            Note: The exact menu may vary depending on the package
+            and seasonal availability.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     KAYAL CRUISE — HOUSEBOAT COLLECTION
+========================================= -->
+
+<section class="boat-collection-section" id="boat-collection">
+
+    <div class="boat-collection-container">
+
+        <div class="boat-collection-heading">
+            <span class="boat-collection-eyebrow">
+                EXPLORE OUR FLEET
+            </span>
+
+            <h2>Find Your Perfect Houseboat</h2>
+
+            <p>
+                Discover our collection of luxury and premium
+                houseboats for an unforgettable backwater escape.
+            </p>
+        </div>
+
+        <div class="boat-collection-grid">
+
+            <!-- 1 BED LUXURY -->
+            <article class="collection-boat-card">
+                <div class="collection-boat-image">
+                    <img src="1bedluxury.jpeg"
+                         alt="1 Bedroom Luxury Houseboat">
+                    <span class="collection-boat-tag">LUXURY</span>
+                </div>
+                <div class="collection-boat-content">
+                    <span>1 BEDROOM</span>
+                    <h3>1 Bed Luxury</h3>
+                    <a href="#" onclick="enquireFleet('1 Bed Luxury Houseboat'); return false;">
+                        Enquire Now <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 1 BED ULTRA LUXURY -->
+            <article class="collection-boat-card">
+                <div class="collection-boat-image">
+                    <img src="1bedultraluxury.jpeg"
+                         alt="1 Bedroom Ultra Luxury Houseboat">
+                    <span class="collection-boat-tag ultra">ULTRA LUXURY</span>
+                </div>
+                <div class="collection-boat-content">
+                    <span>1 BEDROOM</span>
+                    <h3>1 Bed Ultra Luxury</h3>
+                    <a href="#" onclick="enquireFleet('1 Bed Ultra Luxury Houseboat'); return false;">
+                        Enquire Now <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+
+             <!-- 2 BED LUXURY -->
+            <article class="collection-boat-card">
+                <div class="collection-boat-image">
+                    <img src="2bedluxury.jpeg"
+                         alt="2 Bedroom Luxury Houseboat">
+                    <span class="collection-boat-tag">LUXURY</span>
+                </div>
+                <div class="collection-boat-content">
+                    <span>2 BEDROOMS</span>
+                    <h3>2 Bed Luxury</h3>
+                    <a href="#" onclick="enquireFleet('2 Bed Luxury Houseboat'); return false;">
+                        Enquire Now <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 3 BED LUXURY -->
+            <article class="collection-boat-card">
+                <div class="collection-boat-image">
+                    <img src="3bedluxury.jpeg"
+                         alt="3 Bedroom Luxury Houseboat">
+                    <span class="collection-boat-tag">LUXURY</span>
+                </div>
+                <div class="collection-boat-content">
+                    <span>3 BEDROOMS</span>
+                    <h3>3 Bed Luxury</h3>
+                    <a href="#" onclick="enquireFleet('3 Bed Luxury Houseboat'); return false;">
+                        Enquire Now <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+
+            <!-- 3 BED PREMIUM -->
+            <article class="collection-boat-card">
+                <div class="collection-boat-image">
+                    <img src="3bedpremium.jpeg"
+                         alt="3 Bedroom Premium Houseboat">
+                    <span class="collection-boat-tag premium">PREMIUM</span>
+                </div>
+                <div class="collection-boat-content">
+                    <span>3 BEDROOMS</span>
+                    <h3>3 Bed Premium</h3>
+                    <a href="#" onclick="enquireFleet('3 Bed Premium Houseboat'); return false;">
+                        Enquire Now <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 5 BED LUXURY -->
+            <article class="collection-boat-card">
+                <div class="collection-boat-image">
+                    <img src="5bedluxury.jpeg"
+                         alt="5 Bedroom Luxury Houseboat">
+                    <span class="collection-boat-tag">LUXURY</span>
+                </div>
+                <div class="collection-boat-content">
+                    <span>5 BEDROOMS</span>
+                    <h3>5 Bed Luxury</h3>
+                    <a href="#" onclick="enquireFleet('5 Bed Luxury Houseboat'); return false;">
+                        Enquire Now <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 5 BED PREMIUM -->
+            <article class="collection-boat-card">
+                <div class="collection-boat-image">
+                    <img src="5bedpremium.jpeg"
+                         alt="5 Bedroom Premium Houseboat">
+                    <span class="collection-boat-tag premium">PREMIUM</span>
+                </div>
+                <div class="collection-boat-content">
+                    <span>5 BEDROOMS</span>
+                    <h3>5 Bed Premium</h3>
+                    <a href="#" onclick="enquireFleet('5 Bed Premium Houseboat'); return false;">
+                        Enquire Now <span>→</span>
+                    </a>
+                </div>
+            </article>
+
+            
+
+           
+
+        </div>
+
+        <div class="boat-collection-footer">
+            <p>Need help choosing the right houseboat?</p>
+            <a href="#" onclick="enquireFleet('Custom Houseboat Enquiry'); return false;">
+                Plan Your Cruise →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<!-- =========================================
+     CONTACT
+========================================= -->
+
+<section class="section section-dark" id="contact">
+
+    <div class="container">
+
+        <div class="contact-grid">
+
+
+            <div class="contact-info">
+
+                <div class="eyebrow">
+                    CONTACT KAYAL CRUISE
+                </div>
+
+                <h2 class="section-title">
+                    Plan Your Backwater Journey
+                </h2>
+
+                <p>
+                    Ready to experience Kerala from the water?
+                    Whether you are planning a romantic getaway,
+                    family holiday, group trip or a relaxing day
+                    on the backwaters, our team will help you choose
+                    the right houseboat and cruise option.
+                </p>
+
+
+                <div class="contact-details">
+
+
+
+
+                    <div class="contact-detail">
+
+                        <small>
+                            Phone
+                        </small>
+
+                        <span>
+                           +91 9539006660
+                        </span>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <small>
+                            WhatsApp
+                        </small>
+
+                        <span>
+                            +91 9539006660
+                        </span>
+
+                    </div>
+
+
+                  
+
+
+                    <div class="contact-detail">
+
+                        <small>
+                            Boarding Points
+                        </small>
+
+                        <span>
+                            Alleppey | Kumarakom
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- INQUIRY FORM -->
+
+            <form class="inquiry-form" id="inquiryForm">
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Your name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Phone / WhatsApp
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Your phone number"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Your email">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Travel Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="date"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Number of Guests
+                        </label>
+
+                        <input
+                            type="number"
+                            id="guests"
+                            min="1"
+                            placeholder="Guests"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Bedrooms Required
+                        </label>
+
+                        <select id="bedrooms">
+
+                            <option value="">
+                                Select
+                            </option>
+
+                            <option>
+                                1 Bedroom
+                            </option>
+
+                            <option>
+                                2 Bedrooms
+                            </option>
+
+                            <option>
+                                3 Bedrooms
+                            </option>
+
+                            <option>
+                                More / Group
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Cruise Type
+                        </label>
+
+                        <select id="cruiseType">
+
+                            <option>
+                                Overnight
+                            </option>
+
+                            <option>
+                                Day Cruise
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Preferred Location
+                        </label>
+
+                        <select id="location">
+
+                            <option>
+                                Alleppey
+                            </option>
+
+                            <option>
+                                Kumarakom
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group full">
+
+                        <label>
+                            Special Requirements
+                        </label>
+
+                        <textarea
+                            id="requirements"
+                            placeholder="Tell us anything we should know..."></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="form-submit">
+
+                    Send Inquiry on WhatsApp ↗
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+
+            <div class="footer-brand">
+
+                <strong>KAYAL CRUISE</strong>
+
+                <p>
+                    Houseboat Cruises in Alleppey & Kumarakom.
+                    Experience Kerala on the water.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Explore</h4>
+
+                <a href="#home">
+                    Home
+                </a>
+
+                <a href="#story">
+                    Our Story
+                </a>
+
+                <a href="#destinations">
+                    Destinations
+                </a>
+
+                <a href="#fleet">
+                    Our Fleet
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Journey</h4>
+
+              
+
+                <a href="#cruises">
+                    Day Cruise
+                </a>
+
+                <a href="#food">
+                    Food
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Kayal Cruise. All Rights Reserved.
+            </span>
+
+            <span>
+                Alleppey | Kumarakom
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     WHATSAPP FLOAT
+========================================= -->
+
+<!-- WHATSAPP CONTACT NUMBER -->
+
+<a
+    href="https://wa.me/919539006660?text=Hello%20Kayal%20Cruise,%20I%20would%20like%20to%20make%20an%20inquiry."
+    target="_blank"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp">
+
+    ☎
+
+</a>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script>
+
+
+/* =========================================
+   HEADER SCROLL
+========================================= */
+
+const header = document.getElementById("header");
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 30) {
+
+        header.classList.add("scrolled");
+
+    } else {
+
+        header.classList.remove("scrolled");
+
+    }
+
+});
+
+
+/* =========================================
+   MOBILE MENU
+========================================= */
+
+const menuButton =
+    document.getElementById("menuButton");
+
+const mobileMenu =
+    document.getElementById("mobileMenu");
+
+
+menuButton.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("active");
+
+});
+
+
+document
+    .querySelectorAll(".mobile-menu a")
+    .forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            mobileMenu.classList.remove("active");
+
+        });
+
+    });
+
+
+/* =========================================
+   CRUISE TABS
+========================================= */
+
+const tabs =
+    document.querySelectorAll(".cruise-tab");
+
+const panels =
+    document.querySelectorAll(".cruise-panel");
+
+
+tabs.forEach(tab => {
+
+    tab.addEventListener("click", () => {
+
+        const target =
+            tab.getAttribute("data-tab");
+
+
+        tabs.forEach(item => {
+
+            item.classList.remove("active");
+
+        });
+
+
+        panels.forEach(panel => {
+
+            panel.classList.remove("active");
+
+        });
+
+
+        tab.classList.add("active");
+
+        document
+            .getElementById(target)
+            .classList.add("active");
+
+    });
+
+});
+
+
+/* =========================================
+   WHATSAPP INQUIRY FORM
+========================================= */
+
+const form =
+    document.getElementById("inquiryForm");
+
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+
+    const name =
+        document.getElementById("name").value;
+
+    const phone =
+        document.getElementById("phone").value;
+
+    const email =
+        document.getElementById("email").value;
+
+    const date =
+        document.getElementById("date").value;
+
+    const guests =
+        document.getElementById("guests").value;
+
+    const bedrooms =
+        document.getElementById("bedrooms").value;
+
+    const cruiseType =
+        document.getElementById("cruiseType").value;
+
+    const location =
+        document.getElementById("location").value;
+
+    const requirements =
+        document.getElementById("requirements").value;
+
+
+    const message =
+
+`Hello Kayal Cruise,
+
+I would like to make a houseboat inquiry.
+
+Name: ${name}
+Phone / WhatsApp: ${phone}
+Email: ${email || "Not provided"}
+Travel Date: ${date}
+Number of Guests: ${guests}
+Bedrooms Required: ${bedrooms || "Not specified"}
+Cruise Type: ${cruiseType}
+Preferred Location: ${location}
+
+Special Requirements:
+${requirements || "None"}
+
+Thank you.`;
+
+
+    /*
+       ========================================
+       WHATSAPP CONTACT NUMBER
+       ========================================
+    */
+
+    const whatsappNumber =
+        "919539006660";
+
+
+    const whatsappURL =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        encodeURIComponent(message);
+
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+
+});
+
+
+/* =========================================
+   REVEAL ANIMATION
+========================================= */
+
+const observer =
+    new IntersectionObserver(
+
+        entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.style.opacity = "1";
+
+                    entry.target.style.transform =
+                        "translateY(0)";
+
+                    observer.unobserve(
+                        entry.target
+                    );
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: .08
+        }
+
+    );
+
+
+document
+    .querySelectorAll(
+        ".fleet-card, .why-card, .food-card, .destination-card"
+    )
+    .forEach(element => {
+
+        element.style.opacity = "0";
+
+        element.style.transform =
+            "translateY(25px)";
+
+        element.style.transition =
+            "opacity .7s ease, transform .7s ease";
+
+        observer.observe(element);
+
+    });
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<script>
+function enquireFleet(packageName) {
+
+    // Replace this with Kayal Cruise's actual WhatsApp number
+    const whatsappNumber = "919539006660";
+
+    const message = `Hello Kayal Cruise,
+
+I am interested in the following houseboat package:
+
+Package: ${packageName}
+
+Please share the details, availability and pricing.
+
+Thank you.`;
+
+    const whatsappURL =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+}
+</script>
+
+
+
+
+
+
+</body>
+</html>
